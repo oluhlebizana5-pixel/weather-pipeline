@@ -4,3 +4,4 @@ data/
 *.duckdb
 target/
 logs/
+.tmp_dagster_home_*/

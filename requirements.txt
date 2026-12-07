@@ -5,3 +5,6 @@ duckdb
 pyyaml
 dbt-core
 dbt-duckdb
+dagster
+dagster-webserver
+dagster-dbt
