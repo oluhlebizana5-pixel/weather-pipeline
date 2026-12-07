@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: dim_city
+    description: "One row per city with its location."
+    columns:
+      - name: city
+        tests:
+          - unique
+          - not_null
+      - name: hemisphere
+        tests:
+          - accepted_values:
+              values: ['Northern', 'Southern']
+
+  - name: fct_daily_weather
+    description: "Daily weather summary per city."
+    columns:
+      - name: daily_id
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - relationships:
+              to: ref('dim_city')
+              field: city

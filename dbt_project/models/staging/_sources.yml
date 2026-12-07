@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    tables:
+      - name: weather_hourly
+        meta:
+          external_location: "../data/raw/weather/*/*.parquet"

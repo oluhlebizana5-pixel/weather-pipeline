@@ -3,3 +3,5 @@ pandas
 pyarrow
 duckdb
 pyyaml
+dbt-core
+dbt-duckdb

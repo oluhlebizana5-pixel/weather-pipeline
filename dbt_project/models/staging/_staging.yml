@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_weather_hourly
+    description: "Hourly weather readings per city, cleaned and renamed."
+    columns:
+      - name: weather_id
+        description: "One row per city per hour."
+        tests:
+          - unique
+          - not_null
+      - name: city
+        tests:
+          - not_null
+      - name: observed_at
+        tests:
+          - not_null
