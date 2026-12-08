@@ -8,3 +8,5 @@ dbt-duckdb
 dagster
 dagster-webserver
 dagster-dbt
+streamlit
+pytest
